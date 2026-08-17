@@ -1,0 +1,29 @@
+FAKE SAMPLE — generated for this case study. No real customer or venue data.
+Layout mirrors "template A" (itemized POS receipt, separate hours/goods tables).
+
+┌──────────────────────────────────────────┐
+│           RACK & CUE BILLIARDS           │
+│      12 Example St, District 9, HCMC     │
+│             Tel: 0900 000 001            │
+│                                          │
+│            PAYMENT RECEIPT               │
+│  No: 500900123               print #1    │
+│  Table   ZONE A - A-17                   │
+│  Customer        NGUYEN VAN DEMO         │
+│  Member card     0900000015              │
+│  Check-in: 15:34 18/08/2026              │
+│  Printed:  17:10                         │
+│                                          │
+│  ── TABLE TIME ─────────────────────────│
+│  15:34 - 17:02 = 88 min   1,500/min      │
+│                              132,000     │
+│  ── ITEMS ──────────────────────────────│
+│  Iced tea            2 × 15,000  30,000  │
+│  Snack tray          1 × 45,000  45,000  │
+│                                          │
+│  Hours subtotal:            132,000      │
+│  Goods subtotal:             75,000      │
+│                                          │
+│  PAY                        207,000      │
+│  Cash                       207,000      │
+└──────────────────────────────────────────┘

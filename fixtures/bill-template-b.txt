@@ -1,0 +1,32 @@
+FAKE SAMPLE — generated for this case study. No real customer or venue data.
+Layout mirrors "template B" (single service table, no printed subtotals,
+member phone shares its line with non-phone card codes).
+
+┌──────────────────────────────────────────┐
+│            RACK & CUE CLUB               │
+│        45 Sample Rd, Hanoi               │
+│  Tel: 0900 000 002    Receipt: 197555    │
+│                                          │
+│            RECEIPT - B.09                │
+│  Card: 0387000042                        │
+│  Card holder: TRAN THI DEMO              │
+│  Start: 09:11:28 18/Aug/2026             │
+│                                          │
+│  SERVICES USED                           │
+│  Name              Qty        Amount     │
+│  Table time Zone   2h54" x 39,000        │
+│   B.09                        113,000    │
+│  Mineral water     2 x 15,000  30,000    │
+│  Instant noodles   1 x 30,000  30,000    │
+│  Cue rental        1 x 20,000       0    │ (100% promo)
+│                                          │
+│  Total (T)                    173,000    │
+│  Total (T+V-G)                173,000    │
+│  Cash tendered                200,000    │
+│  Change                        27,000    │
+│  NI: 2026-08-18 12:15:43                 │
+└──────────────────────────────────────────┘
+
+Note: on this template the "Card:" line can also hold "KL" (walk-in) or a
+short club code like "8386" — the pipeline must reject those as "no phone",
+not crash and not judge them inside the prompt.

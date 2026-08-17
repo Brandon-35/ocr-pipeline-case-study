@@ -1,0 +1,22 @@
+{
+  "merchant": "Rack & Cue Billiards",
+  "bill_type": "template_a",
+  "bill_no": "500900123",
+  "customer_phone": "0900000015",
+  "print_count": 1,
+  "zone": "ZONE A",
+  "table": "A-17",
+  "check_in_at": "2026-08-18T15:34",
+  "printed_at": "2026-08-18T17:10",
+  "goods_lines": [
+    { "name": "Iced tea", "qty": 2, "unit_price": 15000, "line_total": 30000, "discount_pct": 0, "note": null },
+    { "name": "Snack tray", "qty": 1, "unit_price": 45000, "line_total": 45000, "discount_pct": 0, "note": null }
+  ],
+  "hour_lines": [
+    { "label": "Table time", "from": "15:34", "to": "17:02", "minutes": 88, "rate_per_min": 1500, "line_total": 132000 }
+  ],
+  "subtotal_goods": 75000,
+  "subtotal_hours": 132000,
+  "total": 207000,
+  "confidence": 0.97
+}

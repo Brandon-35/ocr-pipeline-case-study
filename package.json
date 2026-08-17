@@ -1,0 +1,23 @@
+{
+  "name": "ocr-pipeline-case-study",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Case study: an LLM-powered receipt-OCR pipeline with layered fraud controls, extracted (sanitized) from a production loyalty system",
+  "type": "module",
+  "scripts": {
+    "demo": "tsx src/demo.ts",
+    "serve": "tsx src/server.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.13.0",
+    "hono": "^4.6.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "merchant": "Rack & Cue Club",
+  "bill_type": "template_b",
+  "bill_no": "197555",
+  "customer_phone": "0387000042",
+  "print_count": 1,
+  "zone": null,
+  "table": "B.09",
+  "check_in_at": "2026-08-18T09:11",
+  "printed_at": "2026-08-18T12:15",
+  "goods_lines": [
+    { "name": "Mineral water", "qty": 2, "unit_price": 15000, "line_total": 30000, "discount_pct": 0, "note": null },
+    { "name": "Instant noodles", "qty": 1, "unit_price": 30000, "line_total": 30000, "discount_pct": 0, "note": null },
+    { "name": "Cue rental", "qty": 1, "unit_price": 20000, "line_total": 0, "discount_pct": 100, "note": null }
+  ],
+  "hour_lines": [
+    { "label": "Table time Zone B.09", "from": null, "to": null, "minutes": 174, "rate_per_min": 650, "line_total": 113000 }
+  ],
+  "subtotal_goods": 51000,
+  "subtotal_hours": 122000,
+  "total": 173000,
+  "confidence": 0.93
+}
