@@ -1,7 +1,7 @@
 # Receipts you can trust: an LLM-OCR pipeline with layered fraud controls
 
 > **Case study.** Sanitized extraction from a production loyalty system I built for a
-> two-branch entertainment venue in Vietnam: customers pay at the counter, photograph
+> two-branch billiards venue in Vietnam: customers pay at the counter, photograph
 > their paper bill in a PWA, and the system reads the bill with Gemini, verifies it,
 > and credits points. All venue and customer data in this repo is fake; the code and
 > the design decisions are real.
@@ -139,9 +139,11 @@ live-data migration avoided by construction. (`src/bill-key.ts`)
 | OCR latency on real bills | 6–13.5s measured |
 | Parse-failure class after constrained decoding | eliminated (was ~5/6 on long bills) |
 | Members seeded from legacy POS data | 3,348 |
-| End-to-end accuracy on the regression bill set | [X]% |
-| Bills auto-approved vs routed to review | [X]% / [X]% |
-| Confirmed double-credit incidents since launch | [X] |
+
+Beyond the numbers: borderline extractions (low confidence, math mismatches,
+unexpected merchants) are routed to a human review queue instead of being
+auto-credited or bounced — the system is built so that the failure mode of
+"OCR was wrong" is *a human looks at it*, never *money moved silently*.
 
 ## Stack
 

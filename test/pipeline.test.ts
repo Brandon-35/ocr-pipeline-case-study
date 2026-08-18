@@ -90,8 +90,8 @@ describe("billIdempotencyKey", () => {
     expect(a).toBe(b);
   });
   it("namespaces template-B bill numbers so cross-POS collisions are impossible", () => {
-    const a = billIdempotencyKey({ merchant: "m", zone: null, table: null, checkInAt: null, billNo: "197092", billType: "template_a" });
-    const b = billIdempotencyKey({ merchant: "m", zone: null, table: null, checkInAt: null, billNo: "197092", billType: "template_b" });
+    const a = billIdempotencyKey({ merchant: "m", zone: null, table: null, checkInAt: null, billNo: "197555", billType: "template_a" });
+    const b = billIdempotencyKey({ merchant: "m", zone: null, table: null, checkInAt: null, billNo: "197555", billType: "template_b" });
     expect(a).not.toBe(b);
   });
   it("falls back to merchant|zone|table|check_in when OCR missed the number", () => {

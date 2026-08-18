@@ -27,7 +27,7 @@ export type BillIdentity = {
  *
  * The two branches run independent POS vendors that number bills independently,
  * so a non-template-A `billNo` is namespaced by `billType` — otherwise POS-B
- * bill 197092 could collide with POS-A bill 197092. Template A (the original,
+ * bill 197555 could collide with POS-A bill 197555. Template A (the original,
  * and the only POS with receipts already in the DB when template B shipped)
  * keeps the un-prefixed basis so existing stored keys stay valid — a live
  * migration avoided by construction.
